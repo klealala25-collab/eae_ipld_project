@@ -25,7 +25,7 @@ def home_page():
 
 
     # ----- Profile image file -----
-    profile_image_file_path = "profile.png"       # TODO: Upload your profile image to the same folder as this script and update this if it has a different name
+    profile_image_file_path = "profile.jpg"       # TODO: Upload your profile image to the same folder as this script and update this if it has a different name
 
     with open(profile_image_file_path, "rb") as img_file:
         img = "data:image/png;base64," + base64.b64encode(img_file.read()).decode()
@@ -52,9 +52,9 @@ def home_page():
 
     # TODO: Modify and adapt the following lines to your info, you can add or remove some details if you want
     st.write("""
-    - 🧑‍💻 I am a ML Eng that you are doing
+    - 🧑‍💻 I am student at EAE Business School
 
-    - 🛩️ prev: <Previous Experience, Background or Studies>
+    - 🛩️ prev: Finished my Bachelors at EPOKA University, Albania in Business Informatics
 
     - ❤️ I love listening to music, hanging out with my friends and exploring new places. I love cats and the beach.
 
