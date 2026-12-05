@@ -4,7 +4,7 @@ import base64
     
 # ----- Page configs (tab title, favicon) -----
 st.set_page_config(
-    page_title="<Your Name> Portfolio",
+    page_title="<Klea's> Portfolio",
     page_icon="📊",
 )
 
@@ -16,12 +16,12 @@ def home_page():
         st.header("Introduction to Programming Languages for Data")
         st.write("###")
         st.write("***Final Project - Nov 2026***")
-        st.write("**Author:** <your name> ")
+        st.write("**Author:** <Klea Lala> ")
         st.write("**Instructor:** [Enric Domingo](https://github.com/enricd)")
 
 
     # ----- Top title -----
-    st.html("""<div style="text-align: center;"><h1 style="text-align: center;">👋 Hi! My name is Enric</h1></div>""")  # TODO: Add your name
+    st.html("""<div style="text-align: center;"><h1 style="text-align: center;">👋 Hi! My name is Klea</h1></div>""")  # TODO: Add your name
 
 
     # ----- Profile image file -----
@@ -40,7 +40,7 @@ def home_page():
 
 
     # ----- Personal title or short description -----
-    current_role = "Current Role and/or Studies or Description"   # TODO: Change this
+    current_role = "Master's student in Big Data & Analytics"   # TODO: Change this
 
     st.html(f"""<div style="text-align: center;"><h4><i>{current_role}</i></h4></div>""")
 
@@ -56,13 +56,11 @@ def home_page():
 
     - 🛩️ prev: <Previous Experience, Background or Studies>
 
-    - ❤️ <Your Passion and/or Interests>
+    - ❤️ I love listening to music, hanging out with my friends and exploring new places. I love cats and the beach.
 
-    - 🤖 <Your Personal Projects>
+    - 🏂 I like going on walks, going to the gym, taking photographies of nature and architecture and dancing.
 
-    - 🏂 <Your Hobbies>
-
-    - 📫 How to reach me: <Your Email>
+    - 📫 How to reach me: <klala@student.eae.es>
 
     - 🏠 Barcelona
     """)
