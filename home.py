@@ -52,9 +52,9 @@ def home_page():
 
     # TODO: Modify and adapt the following lines to your info, you can add or remove some details if you want
     st.write("""
-    - 🧑‍💻 I am student at EAE Business School
+    - 🧑‍💻 I am a student at EAE Business School
 
-    - 🛩️ prev: Finished my Bachelors at EPOKA University, Albania in Business Informatics
+    - 🛩️ prev: Finished my Bachelors at EPOKA University, Tirana, Albania in Business Informatics
 
     - ❤️ I love listening to music, hanging out with my friends and exploring new places. I love cats and the beach.
 
